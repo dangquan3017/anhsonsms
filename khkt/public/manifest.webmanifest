@@ -1,0 +1,14 @@
+{
+  "name": "Anh Sơn SafeMap — Cảnh báo ngập lụt & sạt lở",
+  "short_name": "SafeMap",
+  "description": "Bản đồ số cảnh báo ngập lụt và sạt lở đất tại Anh Sơn, Nghệ An.",
+  "lang": "vi",
+  "start_url": "/#/overview",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#edf3f1",
+  "theme_color": "#063b46",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

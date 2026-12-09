@@ -1,0 +1,12 @@
+# Netlify deployment configuration for Anh Sơn SafeMap (Vite)
+# Add all VITE_FIREBASE_* environment variables in:
+# Netlify Dashboard -> Site configuration -> Environment variables
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

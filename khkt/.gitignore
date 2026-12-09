@@ -1,0 +1,13 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Local environment secrets (NEVER commit .env.local to Git)
+.env
+.env.local
+.env.*.local
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
